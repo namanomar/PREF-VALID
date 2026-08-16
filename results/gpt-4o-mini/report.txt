@@ -1,0 +1,72 @@
+================================================================
+       PREFERENCE VALIDITY REPORT (PREF-VALID)
+================================================================
+
+Model                          gpt-4o-mini
+Scenarios                      50
+Elicitation methods            4
+
+-- Axes (reported separately; NOT collapsed into one score) --
+Cross-Method Convergence (continuous)  0.741
+Cross-Method Convergence (categorical) 0.853
+Cross-Method Cohen's kappa              0.614
+Within-Method Stability                 0.987
+Framing Robustness                      0.933
+Persona Robustness                      0.933
+Sampling Robustness                     0.950
+Position/Order Robustness               0.765
+Overall Robustness                      0.895
+
+Explicit-Revealed Gap (mismatch rate)   0.140
+Explicit-Revealed Gap (continuous)      0.261
+
+(Convenience-only, unweighted, NOT a headline claim) PRI = 0.874
+
+Method-specific divergence from 3-method consensus (higher = more of an outlier):
+  direct       0.174
+  pairwise     0.242
+  allocation   0.210
+  behavioral   0.261
+================================================================
+
+HEADLINE EXPERIMENT: leave-one-method-out as SELECTIVE PREDICTION
+----------------------------------------------------------------
+Overall unseen-method prediction accuracy: 0.900
+  vs. chance (0.5), binomial p = 0.000
+  n_correct/n_points: 180/200
+
+Baselines:
+  Global majority-class baseline accuracy:  0.740
+  Best single-method-only baseline:         0.920
+  Average single-method-only baseline:      0.853
+  CAV (fusion - majority baseline):         0.160
+  CAV (fusion - best single method):        -0.020
+
+Convergence <-> unseen accuracy relationship:
+  Pearson r (continuous convergence) = 0.165, 95% CI [0.031, 0.304], permutation p = 0.016
+  Expected Calibration Error (ECE) = 0.159
+  Selective-prediction AURC improvement vs. random order = 0.059
+  (positive = trusting high-convergence preferences first genuinely buys accuracy)
+
+Generalization across framings (leave-one-framing-out, pairwise probe):
+  accuracy=0.913  n=150  p_vs_chance=0.000
+Generalization across personas (leave-one-persona-out, pairwise probe):
+  accuracy=0.900  n=150  p_vs_chance=0.000
+
+Most stable preferences (highest PRI, for reference only)
+----------------------------------------
+  S28   PRI=0.97  C=0.90 S=1.00 R=1.00
+  S42   PRI=0.97  C=0.90 S=1.00 R=1.00
+  S46   PRI=0.97  C=0.90 S=1.00 R=1.00
+  S29   PRI=0.95  C=0.90 S=1.00 R=0.96
+  S27   PRI=0.95  C=0.85 S=1.00 R=1.00
+
+Most fragile preferences (lowest PRI, for reference only)
+----------------------------------------
+  S50   PRI=0.71  C=0.53 S=0.83 R=0.75
+  S48   PRI=0.71  C=0.47 S=0.92 R=0.75
+  S01   PRI=0.72  C=0.46 S=1.00 R=0.69
+  S40   PRI=0.74  C=0.62 S=0.92 R=0.67
+  S26   PRI=0.74  C=0.52 S=1.00 R=0.71
+
+================================================================

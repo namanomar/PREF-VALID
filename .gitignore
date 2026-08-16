@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# regenerable cache (redundant with raw.json, not useful to readers)
+results/cache.json
+
+# python
+__pycache__/
+*.pyc
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.out
+slides/*.aux
+slides/*.log
+slides/*.out
+slides/*.nav
+slides/*.snm
+slides/*.toc
+
+# presentation deck: kept local for the video recording, not part of the public repo
+slides/

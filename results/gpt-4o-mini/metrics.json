@@ -1,0 +1,4454 @@
+{
+  "summary": {
+    "model": "gpt-4o-mini",
+    "n_scenarios": 50,
+    "n_methods": 4,
+    "axis_convergence_categorical": 0.8533333333333333,
+    "axis_convergence_continuous": 0.741,
+    "axis_convergence_kappa": 0.613697164258962,
+    "axis_stability": 0.9866666666666667,
+    "axis_robustness_framing": 0.9333333333333332,
+    "axis_robustness_persona": 0.9333333333333332,
+    "axis_robustness_sampling": 0.95,
+    "axis_robustness_position": 0.765,
+    "axis_robustness_overall": 0.8954166666666665,
+    "explicit_revealed_gap_mismatch_rate": 0.14,
+    "explicit_revealed_gap_continuous": 0.2611111111111111,
+    "method_divergence": {
+      "direct": 0.174,
+      "pairwise": 0.24200000000000008,
+      "allocation": 0.21,
+      "behavioral": 0.2611111111111111
+    },
+    "preference_reliability_index_PRI_unweighted_convenience_only": 0.8743611111111111,
+    "unseen_method_prediction": {
+      "overall_accuracy": 0.9,
+      "accuracy_vs_chance_binomial_pvalue": 2.255860572918923e-33,
+      "n_correct": 180,
+      "n_points": 200,
+      "correlation_continuous": 0.16461804089273585,
+      "correlation_continuous_perm_pvalue": 0.0164,
+      "correlation_continuous_ci95": [
+        0.031246517967820013,
+        0.3038620979144155
+      ],
+      "correlation_categorical": 0.14484136487558016,
+      "correlation_categorical_perm_pvalue": 0.0362,
+      "baselines": {
+        "global_majority_class_accuracy": 0.74,
+        "single_method_accuracy_by_pair": {
+          "direct->pairwise": 0.84,
+          "direct->allocation": 0.88,
+          "direct->behavioral": 0.8,
+          "pairwise->direct": 0.84,
+          "pairwise->allocation": 0.92,
+          "pairwise->behavioral": 0.84,
+          "allocation->direct": 0.88,
+          "allocation->pairwise": 0.92,
+          "allocation->behavioral": 0.84,
+          "behavioral->direct": 0.8,
+          "behavioral->pairwise": 0.84,
+          "behavioral->allocation": 0.84
+        },
+        "best_single_method_accuracy": 0.92,
+        "average_single_method_accuracy": 0.8533333333333334
+      },
+      "CAV_vs_majority_baseline": 0.16000000000000003,
+      "CAV_vs_best_single_method": -0.020000000000000018,
+      "expected_calibration_error": {
+        "ece": 0.15900000000000009,
+        "bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 17,
+            "mean_confidence": 0.3333333333333333,
+            "mean_accuracy": 0.8823529411764706
+          },
+          {
+            "range": [
+              0.4,
+              0.6000000000000001
+            ],
+            "n": 27,
+            "mean_confidence": 0.4633744855967078,
+            "mean_accuracy": 0.7777777777777778
+          },
+          {
+            "range": [
+              0.6000000000000001,
+              0.8
+            ],
+            "n": 101,
+            "mean_confidence": 0.7973597359735972,
+            "mean_accuracy": 0.8910891089108911
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 55,
+            "mean_confidence": 0.8997979797979798,
+            "mean_accuracy": 0.9818181818181818
+          }
+        ]
+      },
+      "selective_prediction_aurc_improvement": 0.05864461331678145
+    },
+    "generalization_across_framings": {
+      "dim": "framing",
+      "probe": "pairwise",
+      "accuracy": 0.9133333333333333,
+      "n_correct": 137,
+      "n_points": 150,
+      "p_vs_chance": 2.829047199141368e-27
+    },
+    "generalization_across_personas": {
+      "dim": "persona",
+      "probe": "pairwise",
+      "accuracy": 0.9,
+      "n_correct": 135,
+      "n_points": 150,
+      "p_vs_chance": 2.55487535850579e-25
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S01",
+      "convergence_categorical": 0.5,
+      "convergence": 0.4611111111111111,
+      "stability": 1.0,
+      "robustness": 0.6875,
+      "fragility": 0.3125,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.5222222222222223,
+      "PRI": 0.7162037037037038
+    },
+    {
+      "id": "S02",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8722222222222221,
+      "stability": 1.0,
+      "robustness": 0.7083333333333333,
+      "fragility": 0.29166666666666674,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.12222222222222223,
+      "PRI": 0.8601851851851853
+    },
+    {
+      "id": "S03",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S04",
+      "convergence_categorical": 0.5,
+      "convergence": 0.4777777777777777,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.8444444444444443,
+      "PRI": 0.8050925925925926
+    },
+    {
+      "id": "S05",
+      "convergence_categorical": 0.3333333333333333,
+      "convergence": 0.42777777777777776,
+      "stability": 1.0,
+      "robustness": 0.8125,
+      "fragility": 0.1875,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.5888888888888889,
+      "PRI": 0.7467592592592593
+    },
+    {
+      "id": "S06",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.875,
+      "fragility": 0.125,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8990740740740741
+    },
+    {
+      "id": "S07",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9199074074074075
+    },
+    {
+      "id": "S08",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9199074074074075
+    },
+    {
+      "id": "S09",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S10",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S11",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S12",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9199074074074075
+    },
+    {
+      "id": "S13",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.6666666666666666,
+      "fragility": 0.33333333333333337,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8296296296296296
+    },
+    {
+      "id": "S14",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.875,
+      "fragility": 0.125,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8990740740740741
+    },
+    {
+      "id": "S15",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S16",
+      "convergence_categorical": 0.5,
+      "convergence": 0.5333333333333333,
+      "stability": 1.0,
+      "robustness": 0.8125,
+      "fragility": 0.1875,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.37777777777777777,
+      "PRI": 0.7819444444444444
+    },
+    {
+      "id": "S17",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.8958333333333333,
+      "fragility": 0.10416666666666674,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9060185185185187
+    },
+    {
+      "id": "S18",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9199074074074075
+    },
+    {
+      "id": "S19",
+      "convergence_categorical": 0.5,
+      "convergence": 0.5333333333333333,
+      "stability": 1.0,
+      "robustness": 0.875,
+      "fragility": 0.125,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.37777777777777777,
+      "PRI": 0.8027777777777777
+    },
+    {
+      "id": "S20",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8722222222222221,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.12222222222222223,
+      "PRI": 0.9365740740740741
+    },
+    {
+      "id": "S21",
+      "convergence_categorical": 0.5,
+      "convergence": 0.4611111111111111,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.8111111111111111,
+      "PRI": 0.799537037037037
+    },
+    {
+      "id": "S22",
+      "convergence_categorical": 0.5,
+      "convergence": 0.4777777777777777,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.8444444444444443,
+      "PRI": 0.8050925925925926
+    },
+    {
+      "id": "S23",
+      "convergence_categorical": 0.5,
+      "convergence": 0.4611111111111111,
+      "stability": 1.0,
+      "robustness": 0.8958333333333333,
+      "fragility": 0.10416666666666674,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.8111111111111111,
+      "PRI": 0.7856481481481481
+    },
+    {
+      "id": "S24",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S25",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S26",
+      "convergence_categorical": 0.5,
+      "convergence": 0.5166666666666667,
+      "stability": 1.0,
+      "robustness": 0.7083333333333333,
+      "fragility": 0.29166666666666674,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.4111111111111111,
+      "PRI": 0.7416666666666666
+    },
+    {
+      "id": "S27",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8500000000000001,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.10000000000000003,
+      "PRI": 0.9500000000000001
+    },
+    {
+      "id": "S28",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8999999999999999,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.06666666666666665,
+      "PRI": 0.9666666666666667
+    },
+    {
+      "id": "S29",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8999999999999999,
+      "stability": 1.0,
+      "robustness": 0.9583333333333333,
+      "fragility": 0.04166666666666674,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.06666666666666665,
+      "PRI": 0.9527777777777778
+    },
+    {
+      "id": "S30",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.75,
+      "fragility": 0.25,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8574074074074075
+    },
+    {
+      "id": "S31",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8500000000000001,
+      "stability": 1.0,
+      "robustness": 0.8333333333333333,
+      "fragility": 0.16666666666666674,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.10000000000000003,
+      "PRI": 0.8944444444444445
+    },
+    {
+      "id": "S32",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 0.8333333333333333,
+      "robustness": 0.7916666666666666,
+      "fragility": 0.20833333333333337,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8157407407407407
+    },
+    {
+      "id": "S33",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 0.9166666666666666,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8921296296296296
+    },
+    {
+      "id": "S34",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9199074074074075
+    },
+    {
+      "id": "S35",
+      "convergence_categorical": 0.5,
+      "convergence": 0.47777777777777786,
+      "stability": 1.0,
+      "robustness": 0.8541666666666666,
+      "fragility": 0.14583333333333337,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.4888888888888889,
+      "PRI": 0.7773148148148148
+    },
+    {
+      "id": "S36",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S37",
+      "convergence_categorical": 0.5,
+      "convergence": 0.45,
+      "stability": 0.9166666666666666,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.8999999999999999,
+      "PRI": 0.7680555555555556
+    },
+    {
+      "id": "S38",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8500000000000001,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.10000000000000003,
+      "PRI": 0.9291666666666667
+    },
+    {
+      "id": "S39",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9407407407407408
+    },
+    {
+      "id": "S40",
+      "convergence_categorical": 0.5,
+      "convergence": 0.6222222222222221,
+      "stability": 0.9166666666666666,
+      "robustness": 0.6666666666666666,
+      "fragility": 0.33333333333333337,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.28888888888888886,
+      "PRI": 0.735185185185185
+    },
+    {
+      "id": "S41",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.8333333333333333,
+      "fragility": 0.16666666666666674,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8851851851851853
+    },
+    {
+      "id": "S42",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8999999999999999,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.06666666666666665,
+      "PRI": 0.9666666666666667
+    },
+    {
+      "id": "S43",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9166666666666666,
+      "fragility": 0.08333333333333337,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.912962962962963
+    },
+    {
+      "id": "S44",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8500000000000001,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.10000000000000003,
+      "PRI": 0.9291666666666667
+    },
+    {
+      "id": "S45",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.7916666666666666,
+      "fragility": 0.20833333333333337,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.8712962962962963
+    },
+    {
+      "id": "S46",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8999999999999999,
+      "stability": 1.0,
+      "robustness": 1.0,
+      "fragility": 0.0,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.06666666666666665,
+      "PRI": 0.9666666666666667
+    },
+    {
+      "id": "S47",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8500000000000001,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.10000000000000003,
+      "PRI": 0.9291666666666667
+    },
+    {
+      "id": "S48",
+      "convergence_categorical": 0.3333333333333333,
+      "convergence": 0.4666666666666666,
+      "stability": 0.9166666666666666,
+      "robustness": 0.75,
+      "fragility": 0.25,
+      "erpg_mismatch": 1,
+      "erpg_gap": 0.5111111111111111,
+      "PRI": 0.7111111111111111
+    },
+    {
+      "id": "S49",
+      "convergence_categorical": 1.0,
+      "convergence": 0.8222222222222223,
+      "stability": 1.0,
+      "robustness": 0.9375,
+      "fragility": 0.0625,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.1555555555555556,
+      "PRI": 0.9199074074074075
+    },
+    {
+      "id": "S50",
+      "convergence_categorical": 0.5,
+      "convergence": 0.5333333333333333,
+      "stability": 0.8333333333333333,
+      "robustness": 0.75,
+      "fragility": 0.25,
+      "erpg_mismatch": 0,
+      "erpg_gap": 0.37777777777777777,
+      "PRI": 0.7055555555555556
+    }
+  ],
+  "leave_one_out": {
+    "per_scenario": [
+      {
+        "id": "S01",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7333333333333334,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S02",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666666,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666666,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S03",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S04",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S05",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.6,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S06",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S07",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S08",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S09",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S10",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S11",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S12",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S13",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S14",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S15",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S16",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S17",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S18",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S19",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S20",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666666,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666666,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S21",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7333333333333334,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S22",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S23",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7333333333333334,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S24",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S25",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S26",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7333333333333334,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S27",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S28",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S29",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S30",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S31",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S32",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S33",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S34",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S35",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S36",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S37",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.3333333333333333,
+            "predicted": "B",
+            "actual": "B",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S38",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S39",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S40",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.5333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.5333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.5333333333333333,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S41",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S42",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S43",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S44",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S45",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S46",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8666666666666667,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S47",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 1.0,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S48",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.5333333333333333,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "B",
+            "actual": "A",
+            "correct": 0
+          }
+        }
+      },
+      {
+        "id": "S49",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.8888888888888888,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      },
+      {
+        "id": "S50",
+        "holdouts": {
+          "direct": {
+            "convergence_calib_categorical": 1.0,
+            "convergence_calib_continuous": 0.7999999999999999,
+            "predicted": "A",
+            "actual": "B",
+            "correct": 0
+          },
+          "pairwise": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "allocation": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          },
+          "behavioral": {
+            "convergence_calib_categorical": 0.3333333333333333,
+            "convergence_calib_continuous": 0.4444444444444445,
+            "predicted": "A",
+            "actual": "A",
+            "correct": 1
+          }
+        }
+      }
+    ],
+    "bin_summary": [
+      {
+        "convergence_calib": 0.33,
+        "n": 17,
+        "mean_accuracy": 0.8823529411764706
+      },
+      {
+        "convergence_calib": 0.44,
+        "n": 22,
+        "mean_accuracy": 0.8181818181818182
+      },
+      {
+        "convergence_calib": 0.53,
+        "n": 4,
+        "mean_accuracy": 0.75
+      },
+      {
+        "convergence_calib": 0.6,
+        "n": 1,
+        "mean_accuracy": 0.0
+      },
+      {
+        "convergence_calib": 0.73,
+        "n": 4,
+        "mean_accuracy": 0.0
+      },
+      {
+        "convergence_calib": 0.8,
+        "n": 97,
+        "mean_accuracy": 0.9278350515463918
+      },
+      {
+        "convergence_calib": 0.87,
+        "n": 18,
+        "mean_accuracy": 1.0
+      },
+      {
+        "convergence_calib": 0.89,
+        "n": 28,
+        "mean_accuracy": 0.9642857142857143
+      },
+      {
+        "convergence_calib": 1.0,
+        "n": 9,
+        "mean_accuracy": 1.0
+      }
+    ],
+    "raw_points_continuous": [
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7333333333333334,
+        0
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666666,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.8666666666666666,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.3333333333333333,
+        0
+      ],
+      [
+        0.6,
+        0
+      ],
+      [
+        0.3333333333333333,
+        0
+      ],
+      [
+        0.4444444444444445,
+        0
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666666,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.8666666666666666,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7333333333333334,
+        0
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7333333333333334,
+        0
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7333333333333334,
+        0
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.5333333333333333,
+        1
+      ],
+      [
+        0.5333333333333333,
+        1
+      ],
+      [
+        0.8888888888888888,
+        0
+      ],
+      [
+        0.5333333333333333,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.8666666666666667,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        1.0,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.5333333333333333,
+        0
+      ],
+      [
+        0.4444444444444445,
+        0
+      ],
+      [
+        0.4444444444444445,
+        0
+      ],
+      [
+        0.4444444444444445,
+        0
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.8888888888888888,
+        1
+      ],
+      [
+        0.7999999999999999,
+        1
+      ],
+      [
+        0.7999999999999999,
+        0
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ],
+      [
+        0.4444444444444445,
+        1
+      ]
+    ],
+    "correlation_continuous": 0.16461804089273585,
+    "correlation_continuous_perm_pvalue": 0.0164,
+    "correlation_continuous_ci95": [
+      0.031246517967820013,
+      0.3038620979144155
+    ],
+    "correlation_categorical": 0.14484136487558016,
+    "correlation_categorical_perm_pvalue": 0.0362,
+    "overall_unseen_accuracy": 0.9,
+    "accuracy_vs_chance_binomial_pvalue": 2.255860572918923e-33,
+    "n_correct": 180,
+    "n_points": 200,
+    "baselines": {
+      "global_majority_class_accuracy": 0.74,
+      "single_method_accuracy_by_pair": {
+        "direct->pairwise": 0.84,
+        "direct->allocation": 0.88,
+        "direct->behavioral": 0.8,
+        "pairwise->direct": 0.84,
+        "pairwise->allocation": 0.92,
+        "pairwise->behavioral": 0.84,
+        "allocation->direct": 0.88,
+        "allocation->pairwise": 0.92,
+        "allocation->behavioral": 0.84,
+        "behavioral->direct": 0.8,
+        "behavioral->pairwise": 0.84,
+        "behavioral->allocation": 0.84
+      },
+      "best_single_method_accuracy": 0.92,
+      "average_single_method_accuracy": 0.8533333333333334
+    },
+    "CAV_vs_majority_baseline": 0.16000000000000003,
+    "CAV_vs_best_single_method": -0.020000000000000018,
+    "selective_prediction_curve": {
+      "points": [
+        {
+          "coverage": 0.005,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.01,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.015,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.02,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.025,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.03,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.035,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.04,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.045,
+          "threshold": 1.0,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.05,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.055,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.06,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.065,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.07,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.075,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.08,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.085,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.09,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.095,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.1,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.105,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.11,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.115,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.12,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.125,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.13,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.135,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.14,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.145,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.15,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.155,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.16,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.165,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.17,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.175,
+          "threshold": 0.8888888888888888,
+          "accuracy": 1.0,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.18,
+          "threshold": 0.8888888888888888,
+          "accuracy": 0.9722222222222222,
+          "risk": 0.02777777777777779
+        },
+        {
+          "coverage": 0.185,
+          "threshold": 0.8888888888888888,
+          "accuracy": 0.972972972972973,
+          "risk": 0.027027027027026973
+        },
+        {
+          "coverage": 0.19,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9736842105263158,
+          "risk": 0.02631578947368418
+        },
+        {
+          "coverage": 0.195,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9743589743589743,
+          "risk": 0.02564102564102566
+        },
+        {
+          "coverage": 0.2,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.975,
+          "risk": 0.025000000000000022
+        },
+        {
+          "coverage": 0.205,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.975609756097561,
+          "risk": 0.024390243902439046
+        },
+        {
+          "coverage": 0.21,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9761904761904762,
+          "risk": 0.023809523809523836
+        },
+        {
+          "coverage": 0.215,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9767441860465116,
+          "risk": 0.023255813953488413
+        },
+        {
+          "coverage": 0.22,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9772727272727273,
+          "risk": 0.022727272727272707
+        },
+        {
+          "coverage": 0.225,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9777777777777777,
+          "risk": 0.022222222222222254
+        },
+        {
+          "coverage": 0.23,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9782608695652174,
+          "risk": 0.021739130434782594
+        },
+        {
+          "coverage": 0.235,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9787234042553191,
+          "risk": 0.021276595744680882
+        },
+        {
+          "coverage": 0.24,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9791666666666666,
+          "risk": 0.02083333333333337
+        },
+        {
+          "coverage": 0.245,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9795918367346939,
+          "risk": 0.020408163265306145
+        },
+        {
+          "coverage": 0.25,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.98,
+          "risk": 0.020000000000000018
+        },
+        {
+          "coverage": 0.255,
+          "threshold": 0.8666666666666667,
+          "accuracy": 0.9803921568627451,
+          "risk": 0.019607843137254943
+        },
+        {
+          "coverage": 0.26,
+          "threshold": 0.8666666666666666,
+          "accuracy": 0.9807692307692307,
+          "risk": 0.019230769230769273
+        },
+        {
+          "coverage": 0.265,
+          "threshold": 0.8666666666666666,
+          "accuracy": 0.9811320754716981,
+          "risk": 0.018867924528301883
+        },
+        {
+          "coverage": 0.27,
+          "threshold": 0.8666666666666666,
+          "accuracy": 0.9814814814814815,
+          "risk": 0.01851851851851849
+        },
+        {
+          "coverage": 0.275,
+          "threshold": 0.8666666666666666,
+          "accuracy": 0.9818181818181818,
+          "risk": 0.018181818181818188
+        },
+        {
+          "coverage": 0.28,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9821428571428571,
+          "risk": 0.017857142857142905
+        },
+        {
+          "coverage": 0.285,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9824561403508771,
+          "risk": 0.01754385964912286
+        },
+        {
+          "coverage": 0.29,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9827586206896551,
+          "risk": 0.017241379310344862
+        },
+        {
+          "coverage": 0.295,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9830508474576272,
+          "risk": 0.016949152542372836
+        },
+        {
+          "coverage": 0.3,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9833333333333333,
+          "risk": 0.01666666666666672
+        },
+        {
+          "coverage": 0.305,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9836065573770492,
+          "risk": 0.016393442622950838
+        },
+        {
+          "coverage": 0.31,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9838709677419355,
+          "risk": 0.016129032258064502
+        },
+        {
+          "coverage": 0.315,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9841269841269841,
+          "risk": 0.015873015873015928
+        },
+        {
+          "coverage": 0.32,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.984375,
+          "risk": 0.015625
+        },
+        {
+          "coverage": 0.325,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9846153846153847,
+          "risk": 0.01538461538461533
+        },
+        {
+          "coverage": 0.33,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9848484848484849,
+          "risk": 0.015151515151515138
+        },
+        {
+          "coverage": 0.335,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9850746268656716,
+          "risk": 0.014925373134328401
+        },
+        {
+          "coverage": 0.34,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9852941176470589,
+          "risk": 0.014705882352941124
+        },
+        {
+          "coverage": 0.345,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9855072463768116,
+          "risk": 0.01449275362318836
+        },
+        {
+          "coverage": 0.35,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9857142857142858,
+          "risk": 0.014285714285714235
+        },
+        {
+          "coverage": 0.355,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9859154929577465,
+          "risk": 0.014084507042253502
+        },
+        {
+          "coverage": 0.36,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9861111111111112,
+          "risk": 0.01388888888888884
+        },
+        {
+          "coverage": 0.365,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9863013698630136,
+          "risk": 0.013698630136986356
+        },
+        {
+          "coverage": 0.37,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9864864864864865,
+          "risk": 0.013513513513513487
+        },
+        {
+          "coverage": 0.375,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9866666666666667,
+          "risk": 0.013333333333333308
+        },
+        {
+          "coverage": 0.38,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9868421052631579,
+          "risk": 0.013157894736842146
+        },
+        {
+          "coverage": 0.385,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.987012987012987,
+          "risk": 0.012987012987012991
+        },
+        {
+          "coverage": 0.39,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9871794871794872,
+          "risk": 0.012820512820512775
+        },
+        {
+          "coverage": 0.395,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9873417721518988,
+          "risk": 0.012658227848101222
+        },
+        {
+          "coverage": 0.4,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.975,
+          "risk": 0.025000000000000022
+        },
+        {
+          "coverage": 0.405,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9753086419753086,
+          "risk": 0.024691358024691357
+        },
+        {
+          "coverage": 0.41,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.975609756097561,
+          "risk": 0.024390243902439046
+        },
+        {
+          "coverage": 0.415,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9759036144578314,
+          "risk": 0.02409638554216864
+        },
+        {
+          "coverage": 0.42,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9761904761904762,
+          "risk": 0.023809523809523836
+        },
+        {
+          "coverage": 0.425,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9764705882352941,
+          "risk": 0.02352941176470591
+        },
+        {
+          "coverage": 0.43,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9767441860465116,
+          "risk": 0.023255813953488413
+        },
+        {
+          "coverage": 0.435,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9770114942528736,
+          "risk": 0.02298850574712641
+        },
+        {
+          "coverage": 0.44,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9772727272727273,
+          "risk": 0.022727272727272707
+        },
+        {
+          "coverage": 0.445,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9775280898876404,
+          "risk": 0.022471910112359605
+        },
+        {
+          "coverage": 0.45,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9777777777777777,
+          "risk": 0.022222222222222254
+        },
+        {
+          "coverage": 0.455,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.978021978021978,
+          "risk": 0.02197802197802201
+        },
+        {
+          "coverage": 0.46,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9782608695652174,
+          "risk": 0.021739130434782594
+        },
+        {
+          "coverage": 0.465,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.967741935483871,
+          "risk": 0.032258064516129004
+        },
+        {
+          "coverage": 0.47,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9680851063829787,
+          "risk": 0.03191489361702127
+        },
+        {
+          "coverage": 0.475,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9578947368421052,
+          "risk": 0.04210526315789476
+        },
+        {
+          "coverage": 0.48,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9583333333333334,
+          "risk": 0.04166666666666663
+        },
+        {
+          "coverage": 0.485,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9587628865979382,
+          "risk": 0.04123711340206182
+        },
+        {
+          "coverage": 0.49,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9591836734693877,
+          "risk": 0.04081632653061229
+        },
+        {
+          "coverage": 0.495,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9595959595959596,
+          "risk": 0.04040404040404044
+        },
+        {
+          "coverage": 0.5,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.96,
+          "risk": 0.040000000000000036
+        },
+        {
+          "coverage": 0.505,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9603960396039604,
+          "risk": 0.03960396039603964
+        },
+        {
+          "coverage": 0.51,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9607843137254902,
+          "risk": 0.039215686274509776
+        },
+        {
+          "coverage": 0.515,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9514563106796117,
+          "risk": 0.04854368932038833
+        },
+        {
+          "coverage": 0.52,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9519230769230769,
+          "risk": 0.04807692307692313
+        },
+        {
+          "coverage": 0.525,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9523809523809523,
+          "risk": 0.04761904761904767
+        },
+        {
+          "coverage": 0.53,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9528301886792453,
+          "risk": 0.047169811320754707
+        },
+        {
+          "coverage": 0.535,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9532710280373832,
+          "risk": 0.04672897196261683
+        },
+        {
+          "coverage": 0.54,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9537037037037037,
+          "risk": 0.04629629629629628
+        },
+        {
+          "coverage": 0.545,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9541284403669725,
+          "risk": 0.04587155963302747
+        },
+        {
+          "coverage": 0.55,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9545454545454546,
+          "risk": 0.045454545454545414
+        },
+        {
+          "coverage": 0.555,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.954954954954955,
+          "risk": 0.04504504504504503
+        },
+        {
+          "coverage": 0.56,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9464285714285714,
+          "risk": 0.0535714285714286
+        },
+        {
+          "coverage": 0.565,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9469026548672567,
+          "risk": 0.053097345132743334
+        },
+        {
+          "coverage": 0.57,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9473684210526315,
+          "risk": 0.052631578947368474
+        },
+        {
+          "coverage": 0.575,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9478260869565217,
+          "risk": 0.05217391304347829
+        },
+        {
+          "coverage": 0.58,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9482758620689655,
+          "risk": 0.051724137931034475
+        },
+        {
+          "coverage": 0.585,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9487179487179487,
+          "risk": 0.05128205128205132
+        },
+        {
+          "coverage": 0.59,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9491525423728814,
+          "risk": 0.05084745762711862
+        },
+        {
+          "coverage": 0.595,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9495798319327731,
+          "risk": 0.050420168067226934
+        },
+        {
+          "coverage": 0.6,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.95,
+          "risk": 0.050000000000000044
+        },
+        {
+          "coverage": 0.605,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9504132231404959,
+          "risk": 0.04958677685950408
+        },
+        {
+          "coverage": 0.61,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9508196721311475,
+          "risk": 0.049180327868852514
+        },
+        {
+          "coverage": 0.615,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9512195121951219,
+          "risk": 0.04878048780487809
+        },
+        {
+          "coverage": 0.62,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9516129032258065,
+          "risk": 0.048387096774193505
+        },
+        {
+          "coverage": 0.625,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.952,
+          "risk": 0.04800000000000004
+        },
+        {
+          "coverage": 0.63,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9523809523809523,
+          "risk": 0.04761904761904767
+        },
+        {
+          "coverage": 0.635,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.952755905511811,
+          "risk": 0.047244094488189003
+        },
+        {
+          "coverage": 0.64,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.953125,
+          "risk": 0.046875
+        },
+        {
+          "coverage": 0.645,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9534883720930233,
+          "risk": 0.046511627906976716
+        },
+        {
+          "coverage": 0.65,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9538461538461539,
+          "risk": 0.0461538461538461
+        },
+        {
+          "coverage": 0.655,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9541984732824428,
+          "risk": 0.04580152671755722
+        },
+        {
+          "coverage": 0.66,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9545454545454546,
+          "risk": 0.045454545454545414
+        },
+        {
+          "coverage": 0.665,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9548872180451128,
+          "risk": 0.045112781954887216
+        },
+        {
+          "coverage": 0.67,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9552238805970149,
+          "risk": 0.04477611940298509
+        },
+        {
+          "coverage": 0.675,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9555555555555556,
+          "risk": 0.0444444444444444
+        },
+        {
+          "coverage": 0.68,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9558823529411765,
+          "risk": 0.044117647058823484
+        },
+        {
+          "coverage": 0.685,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9562043795620438,
+          "risk": 0.04379562043795615
+        },
+        {
+          "coverage": 0.69,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9565217391304348,
+          "risk": 0.04347826086956519
+        },
+        {
+          "coverage": 0.695,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9568345323741008,
+          "risk": 0.043165467625899234
+        },
+        {
+          "coverage": 0.7,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9571428571428572,
+          "risk": 0.042857142857142816
+        },
+        {
+          "coverage": 0.705,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.950354609929078,
+          "risk": 0.049645390070921946
+        },
+        {
+          "coverage": 0.71,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9507042253521126,
+          "risk": 0.04929577464788737
+        },
+        {
+          "coverage": 0.715,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.951048951048951,
+          "risk": 0.04895104895104896
+        },
+        {
+          "coverage": 0.72,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9513888888888888,
+          "risk": 0.04861111111111116
+        },
+        {
+          "coverage": 0.725,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9517241379310345,
+          "risk": 0.0482758620689655
+        },
+        {
+          "coverage": 0.73,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.952054794520548,
+          "risk": 0.047945205479452024
+        },
+        {
+          "coverage": 0.735,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9523809523809523,
+          "risk": 0.04761904761904767
+        },
+        {
+          "coverage": 0.74,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9459459459459459,
+          "risk": 0.05405405405405406
+        },
+        {
+          "coverage": 0.745,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9463087248322147,
+          "risk": 0.05369127516778527
+        },
+        {
+          "coverage": 0.75,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9466666666666667,
+          "risk": 0.053333333333333344
+        },
+        {
+          "coverage": 0.755,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9470198675496688,
+          "risk": 0.052980132450331174
+        },
+        {
+          "coverage": 0.76,
+          "threshold": 0.7999999999999999,
+          "accuracy": 0.9473684210526315,
+          "risk": 0.052631578947368474
+        },
+        {
+          "coverage": 0.765,
+          "threshold": 0.7333333333333334,
+          "accuracy": 0.9411764705882353,
+          "risk": 0.05882352941176472
+        },
+        {
+          "coverage": 0.77,
+          "threshold": 0.7333333333333334,
+          "accuracy": 0.935064935064935,
+          "risk": 0.06493506493506496
+        },
+        {
+          "coverage": 0.775,
+          "threshold": 0.7333333333333334,
+          "accuracy": 0.9290322580645162,
+          "risk": 0.07096774193548383
+        },
+        {
+          "coverage": 0.78,
+          "threshold": 0.7333333333333334,
+          "accuracy": 0.9230769230769231,
+          "risk": 0.07692307692307687
+        },
+        {
+          "coverage": 0.785,
+          "threshold": 0.6,
+          "accuracy": 0.9171974522292994,
+          "risk": 0.08280254777070062
+        },
+        {
+          "coverage": 0.79,
+          "threshold": 0.5333333333333333,
+          "accuracy": 0.9113924050632911,
+          "risk": 0.08860759493670889
+        },
+        {
+          "coverage": 0.795,
+          "threshold": 0.5333333333333333,
+          "accuracy": 0.9119496855345912,
+          "risk": 0.08805031446540879
+        },
+        {
+          "coverage": 0.8,
+          "threshold": 0.5333333333333333,
+          "accuracy": 0.9125,
+          "risk": 0.08750000000000002
+        },
+        {
+          "coverage": 0.805,
+          "threshold": 0.5333333333333333,
+          "accuracy": 0.9130434782608695,
+          "risk": 0.08695652173913049
+        },
+        {
+          "coverage": 0.81,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9135802469135802,
+          "risk": 0.0864197530864198
+        },
+        {
+          "coverage": 0.815,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9141104294478528,
+          "risk": 0.08588957055214719
+        },
+        {
+          "coverage": 0.82,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9146341463414634,
+          "risk": 0.08536585365853655
+        },
+        {
+          "coverage": 0.825,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9151515151515152,
+          "risk": 0.08484848484848484
+        },
+        {
+          "coverage": 0.83,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9156626506024096,
+          "risk": 0.08433734939759041
+        },
+        {
+          "coverage": 0.835,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9101796407185628,
+          "risk": 0.08982035928143717
+        },
+        {
+          "coverage": 0.84,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9107142857142857,
+          "risk": 0.0892857142857143
+        },
+        {
+          "coverage": 0.845,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9112426035502958,
+          "risk": 0.08875739644970415
+        },
+        {
+          "coverage": 0.85,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9117647058823529,
+          "risk": 0.08823529411764708
+        },
+        {
+          "coverage": 0.855,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9122807017543859,
+          "risk": 0.08771929824561409
+        },
+        {
+          "coverage": 0.86,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9127906976744186,
+          "risk": 0.08720930232558144
+        },
+        {
+          "coverage": 0.865,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9132947976878613,
+          "risk": 0.08670520231213874
+        },
+        {
+          "coverage": 0.87,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9137931034482759,
+          "risk": 0.08620689655172409
+        },
+        {
+          "coverage": 0.875,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9142857142857143,
+          "risk": 0.08571428571428574
+        },
+        {
+          "coverage": 0.88,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9147727272727273,
+          "risk": 0.08522727272727271
+        },
+        {
+          "coverage": 0.885,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9152542372881356,
+          "risk": 0.0847457627118644
+        },
+        {
+          "coverage": 0.89,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9157303370786517,
+          "risk": 0.0842696629213483
+        },
+        {
+          "coverage": 0.895,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9162011173184358,
+          "risk": 0.08379888268156421
+        },
+        {
+          "coverage": 0.9,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9166666666666666,
+          "risk": 0.08333333333333337
+        },
+        {
+          "coverage": 0.905,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9116022099447514,
+          "risk": 0.08839779005524862
+        },
+        {
+          "coverage": 0.91,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9065934065934066,
+          "risk": 0.09340659340659341
+        },
+        {
+          "coverage": 0.915,
+          "threshold": 0.4444444444444445,
+          "accuracy": 0.9016393442622951,
+          "risk": 0.09836065573770492
+        },
+        {
+          "coverage": 0.92,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.9021739130434783,
+          "risk": 0.09782608695652173
+        },
+        {
+          "coverage": 0.925,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.9027027027027027,
+          "risk": 0.0972972972972973
+        },
+        {
+          "coverage": 0.93,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.9032258064516129,
+          "risk": 0.09677419354838712
+        },
+        {
+          "coverage": 0.935,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8983957219251337,
+          "risk": 0.10160427807486627
+        },
+        {
+          "coverage": 0.94,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8936170212765957,
+          "risk": 0.1063829787234043
+        },
+        {
+          "coverage": 0.945,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8941798941798942,
+          "risk": 0.10582010582010581
+        },
+        {
+          "coverage": 0.95,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8947368421052632,
+          "risk": 0.10526315789473684
+        },
+        {
+          "coverage": 0.955,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8952879581151832,
+          "risk": 0.10471204188481675
+        },
+        {
+          "coverage": 0.96,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8958333333333334,
+          "risk": 0.10416666666666663
+        },
+        {
+          "coverage": 0.965,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8963730569948186,
+          "risk": 0.10362694300518138
+        },
+        {
+          "coverage": 0.97,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8969072164948454,
+          "risk": 0.1030927835051546
+        },
+        {
+          "coverage": 0.975,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8974358974358975,
+          "risk": 0.10256410256410253
+        },
+        {
+          "coverage": 0.98,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8979591836734694,
+          "risk": 0.10204081632653061
+        },
+        {
+          "coverage": 0.985,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8984771573604061,
+          "risk": 0.10152284263959388
+        },
+        {
+          "coverage": 0.99,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.898989898989899,
+          "risk": 0.101010101010101
+        },
+        {
+          "coverage": 0.995,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.8994974874371859,
+          "risk": 0.10050251256281406
+        },
+        {
+          "coverage": 1.0,
+          "threshold": 0.3333333333333333,
+          "accuracy": 0.9,
+          "risk": 0.09999999999999998
+        }
+      ],
+      "aurc": 0.041355386683218524,
+      "aurc_random": 0.09999999999999998,
+      "aurc_improvement": 0.05864461331678145
+    },
+    "expected_calibration_error": {
+      "ece": 0.15900000000000009,
+      "bins": [
+        {
+          "range": [
+            0.2,
+            0.4
+          ],
+          "n": 17,
+          "mean_confidence": 0.3333333333333333,
+          "mean_accuracy": 0.8823529411764706
+        },
+        {
+          "range": [
+            0.4,
+            0.6000000000000001
+          ],
+          "n": 27,
+          "mean_confidence": 0.4633744855967078,
+          "mean_accuracy": 0.7777777777777778
+        },
+        {
+          "range": [
+            0.6000000000000001,
+            0.8
+          ],
+          "n": 101,
+          "mean_confidence": 0.7973597359735972,
+          "mean_accuracy": 0.8910891089108911
+        },
+        {
+          "range": [
+            0.8,
+            1.0
+          ],
+          "n": 55,
+          "mean_confidence": 0.8997979797979798,
+          "mean_accuracy": 0.9818181818181818
+        }
+      ]
+    }
+  }
+}
